@@ -8,7 +8,6 @@ CONFIGPARSER_FUNCS = {
     "مُكوِّن_إعدادات": "configparser.ConfigParser",
     
     # التنسيقات
-    "افتراضي_إعدادات": "configparser.DEFAULTSECT",
     "تكوين_افتراضي": "configparser.DEFAULTSECT",
     
     # القراءة
