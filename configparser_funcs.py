@@ -101,5 +101,5 @@ CONFIGPARSER_HELP = [
 ]
 
 IMPORT_NAME = "configparser"
-IMPORT_CHECK = "configparser\."
+IMPORT_CHECK = r"configparser\."
 IMPORT_STATEMENT = "import configparser"
