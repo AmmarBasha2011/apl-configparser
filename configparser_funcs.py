@@ -45,11 +45,9 @@ CONFIGPARSER_FUNCS = {
     # الاستيفاء
     "BasicInterpolation": "configparser.BasicInterpolation",
     "ExtendedInterpolation": "configparser.ExtendedInterpolation",
-    "RawInterpolation": "configparser.RawInterpolation",
     
     # التكوين المُنظّم
     "RawConfigParser": "configparser.RawConfigParser",
-    "SafeConfigParser": "configparser.SafeConfigParser",
     
     # الخصائص
     "افتراضي_إعدادات": "config.defaults",

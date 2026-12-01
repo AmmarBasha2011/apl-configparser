@@ -47,9 +47,7 @@
 | `احصل_كل` | `config.items` | دالة |
 | `BasicInterpolation` | `configparser.BasicInterpolation` | دالة |
 | `ExtendedInterpolation` | `configparser.ExtendedInterpolation` | دالة |
-| `RawInterpolation` | `configparser.RawInterpolation` | دالة |
 | `RawConfigParser` | `configparser.RawConfigParser` | دالة |
-| `SafeConfigParser` | `configparser.SafeConfigParser` | دالة |
 | `مفاتيح_افتراضية` | `config.defaults` | دالة |
 | `بادئة_تعليق` | `config._comment_prefixes` | دالة |
 | `DEFAULT` | `configparser.DEFAULTSECT` | دالة |
