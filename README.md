@@ -52,6 +52,9 @@
 | `بادئة_تعليق` | `config._comment_prefixes` | دالة |
 | `DEFAULT` | `configparser.DEFAULTSECT` | دالة |
 | `الافتراضي` | `configparser.DEFAULTSECT` | دالة |
+| `أنشئ_مُكوِّن` | `configparser.ConfigParser` | دالة |
+| `محلل_إعدادات` | `configparser.ConfigParser` | دالة |
+| `مُكوِّن` | `configparser.ConfigParser` | دالة |
 
 ## الملفات
 

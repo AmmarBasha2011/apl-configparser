@@ -59,6 +59,9 @@ CONFIGPARSER_FUNCS = {
     # القسم الافتراضي
     "DEFAULT": "configparser.DEFAULTSECT",
     "الافتراضي": "configparser.DEFAULTSECT",
+    "أنشئ_مُكوِّن": "configparser.ConfigParser",
+    "محلل_إعدادات": "configparser.ConfigParser",
+    "مُكوِّن": "configparser.ConfigParser",
 }
 
 CONFIGPARSER_PATTERN = r"(?<![\w.\u0600-\u06FF])(" + "|".join(sorted(CONFIGPARSER_FUNCS.keys(), key=len, reverse=True)) + r")\s*\("
