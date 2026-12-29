@@ -1,3 +1,5 @@
+Last updated: 2026-12-02
+
 # مكتبة configparser للغة APL
 
 كلمات عربية إضافية للغة APL (configparser).
